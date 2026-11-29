@@ -96,4 +96,4 @@ README.md
 - Rodrigo Villegas Valdez
 - Miriam Alejandra Bazaldua Machado
 
-Materia: Sistemas Programables. Profesor: [nombre del profesor].
+Materia: Sistemas Programables. Profesor: Juan Manuel Ferreiro Torres

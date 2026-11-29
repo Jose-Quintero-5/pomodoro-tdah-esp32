@@ -92,8 +92,8 @@ README.md
 ## Equipo
 
 - José de Jesús Quintero Noris
-- [nombre 2]
-- [nombre 3]
-- [nombre 4]
+- Jiménez Duarte Daniel
+- Rodrigo Villegas Valdez
+- Miriam Alejandra Bazaldua Machado
 
 Materia: Sistemas Programables. Profesor: [nombre del profesor].
